@@ -1,6 +1,6 @@
 # Le header.
 
-![](https://www.casimages.com/i/180719075854187730.png.html)
+![](https://www.casimages.com/i/180719080232415270.png.html)
 
 Le Header est composé de trois parties : 
 * Logo de l'entreprise (gauche)
