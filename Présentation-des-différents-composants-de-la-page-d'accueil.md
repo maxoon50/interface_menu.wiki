@@ -35,7 +35,7 @@ Lorsque l'on reste plus de trois secondes focus sur un élément, on peut voir:
 - Pour les enregistrements: un extrait avec défilement en dessous qui renseigne le titre, le temps et un résumé. 
 - Pour les films: la bande annonce, avec bandeau en dessous indiquant infos et résumé du film, ainsi que son prix.
 
-#La modal de customisation du contenu
+# La modal de customisation du contenu
 
 Cette modal apparait au clic sur les sous-menus:
 1. Les chaînes 
