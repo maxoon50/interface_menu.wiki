@@ -1,5 +1,7 @@
 # Le header.
 
+![](https://www.casimages.com/i/180719075854187730.png.html)
+
 Le Header est composé de trois parties : 
 * Logo de l'entreprise (gauche)
 * Date / heure à droite
