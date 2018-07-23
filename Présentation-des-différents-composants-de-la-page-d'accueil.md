@@ -1,6 +1,5 @@
 # Le header.
 
-![](https://www.casimages.com/i/180719080232415270.png.html)
 
 Le Header est composé de trois parties : 
 * Logo de l'entreprise (gauche)
@@ -57,3 +56,14 @@ Les enregistrements sont faits sur une autre page, et sur cette modal, l'utilisa
 
 L'utilisateur peut sélectionner / déselectionner ses applications favorites, en appuyant sur enter. Si une application est favorite et qu'il tape enter, elle sera enlevée des favoris, à l'inverse, elle sera ajoutée.
 Lorsqu'il quittera la page en appuyant sur retour, les éléments seront sauvegardés, et les éléments sur la page d'accueil rechargés.
+
+# Les vignettes
+
+Les vignettes sont les composants qui permettent de voir les contenus. Elle sont composées de : 
+* une image
+* texte
+
+Elles seront de trois types:
+* petites pour les apps
+* grandes horizontales pour les films
+* moyenne pour les contents et chaînes 
