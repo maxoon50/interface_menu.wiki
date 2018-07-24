@@ -6,6 +6,8 @@ Le Header est composé de trois parties :
 * Date / heure à droite
 * Nom  de l'utilisateur (à gauche de la date)
 
+## Le profil
+Il est composé d'un avatar et d'un pseudo.
 Il est possible de sélectionner un autre  user en cliquant enter sur l'icone profil :  les autres utilisateurs sont visibles les uns à côté des autres, à l'horizontale. Au click sur enter sur le user sélectionné, le nouveau profil est sélectionné, et le menu se réaffiche selon les préférences de ce user.
 
 # Le menu principal.
