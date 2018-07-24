@@ -67,3 +67,19 @@ Elles seront de trois types:
 * petites pour les apps
 * grandes horizontales pour les films
 * moyenne pour les contents et chaînes 
+
+Pour toutes les vignettes au focus : border shadow.
+
+## vignette chaîne et vignette content
+ au focus:
+* la video se met en marche au bout de 2 sec
+* en dessous : chaine + titre (défilement si titre trop long)
+
+## vignette film
+au focus:
+* la bande annonce se met en marche au bout de 2 sec sur partie haute
+* sur partie basse : le titre, réalisateur, le prix , la durée, la langue & le type
+
+## vignette app
+Rien de spécial
+
